@@ -1,0 +1,172 @@
+/* ==========================================================
+   ASPREA PROPIEDADES — Hoja de estilos compartida
+   Paleta y tipografías del manual de marca.
+========================================================== */
+:root{
+  --navy-900:#0F1430;   /* fondo principal oscuro */
+  --navy-800:#141A3C;
+  --navy-700:#1C2350;
+  --navy-600:#2A3163;   /* navy medio (degradé) */
+  --gold:#C9A24B;       /* dorado de marca */
+  --gold-light:#E0C070; /* brillo dorado */
+  --white:#FFFFFF;
+  --paper:#F7F6F2;      /* fondo claro de secciones */
+  --ink:#1B1E2B;        /* texto sobre fondo claro */
+  --muted:#6B7080;
+  --serif:'Cinzel', serif;
+  --sans:'Montserrat', system-ui, sans-serif;
+  --maxw:1180px;
+  --radius:10px;
+  --shadow:0 12px 30px rgba(15,20,48,.12);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.6}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.eyebrow{font-family:var(--sans);letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;font-weight:600;color:var(--gold)}
+h2.title{font-family:var(--serif);font-weight:600;font-size:2.1rem;letter-spacing:.04em;margin:10px 0 14px;color:var(--navy-900)}
+.section-head{max-width:640px;margin-bottom:46px}
+.section-head p{color:var(--muted)}
+
+/* Botones */
+.btn{display:inline-block;font-weight:600;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;padding:14px 28px;border-radius:6px;transition:.25s;cursor:pointer;border:1.5px solid transparent}
+.btn-gold{background:var(--gold);color:var(--navy-900)}
+.btn-gold:hover{background:var(--gold-light)}
+.btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+
+/* ====================== HEADER / NAV ====================== */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
+header.scrolled,header.solid{background:var(--navy-900);box-shadow:0 6px 24px rgba(0,0,0,.25)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px}
+.brand{display:flex;flex-direction:column;line-height:1}
+.brand .name{font-family:var(--serif);font-weight:700;font-size:1.55rem;letter-spacing:.34em;color:var(--gold)}
+.brand .sub{font-family:var(--sans);font-weight:500;font-size:.6rem;letter-spacing:.42em;color:var(--white);margin-top:5px;padding-left:.34em}
+.nav-links{display:flex;gap:34px;align-items:center}
+.nav-links a{font-size:.82rem;font-weight:500;letter-spacing:.04em;color:var(--white);text-transform:uppercase;transition:.2s}
+.nav-links a:hover,.nav-links a.active{color:var(--gold)}
+.nav-toggle{display:none;background:none;border:0;color:var(--white);font-size:1.6rem;cursor:pointer}
+
+/* ====================== SPLIT HERO (selector Casas / Proyectos) ====================== */
+.split{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;gap:26px;
+  max-width:1340px;margin:0 auto;padding:108px 24px 24px;align-items:stretch}
+.panel{position:relative;border-radius:14px;overflow:hidden;display:flex;align-items:flex-end;
+  min-height:calc(100vh - 132px);color:var(--white);isolation:isolate;
+  border:1px solid rgba(201,162,75,.25);transition:.4s}
+.panel .bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;transition:transform .6s ease}
+.panel::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(180deg, rgba(15,20,48,.25) 0%, rgba(15,20,48,.55) 55%, rgba(15,20,48,.92) 100%)}
+.panel:hover{border-color:var(--gold)}
+.panel:hover .bg{transform:scale(1.06)}
+.panel-inner{padding:48px;width:100%}
+.panel .kicker{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.panel h2{font-family:var(--serif);font-weight:700;font-size:3.4rem;letter-spacing:.06em;margin:10px 0 12px}
+.panel p{max-width:380px;font-weight:300;color:rgba(255,255,255,.85);margin-bottom:26px}
+.panel .go{display:inline-flex;align-items:center;gap:12px;font-weight:600;font-size:.85rem;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--navy-900);background:var(--gold);
+  padding:14px 30px;border-radius:6px;transition:.25s}
+.panel:hover .go{background:var(--gold-light)}
+.panel .go .arrow{transition:transform .25s}
+.panel:hover .go .arrow{transform:translateX(5px)}
+.split-brand{position:absolute;top:96px;left:0;right:0;text-align:center;z-index:5;pointer-events:none}
+.split-brand .name{font-family:var(--serif);font-weight:700;font-size:1.4rem;letter-spacing:.4em;color:var(--gold)}
+.split-brand .sub{display:block;font-size:.58rem;letter-spacing:.45em;color:#fff;margin-top:6px}
+
+/* ====================== HERO interno (páginas) ====================== */
+.page-hero{position:relative;min-height:60vh;display:flex;align-items:flex-end;color:var(--white);overflow:hidden;
+  background:linear-gradient(120deg, rgba(15,20,48,.9), rgba(42,49,99,.7)), var(--navy-900)}
+.page-hero .bg{position:absolute;inset:0;z-index:0;background-size:cover;background-position:center;opacity:.35}
+.page-hero .container{position:relative;z-index:2;padding-bottom:54px;padding-top:120px}
+.page-hero h1{font-family:var(--serif);font-weight:600;font-size:3rem;letter-spacing:.05em;margin-top:10px}
+.page-hero p{max-width:560px;font-weight:300;color:rgba(255,255,255,.85);margin-top:14px}
+.breadcrumb{font-size:.78rem;color:rgba(255,255,255,.6);letter-spacing:.04em}
+.breadcrumb a:hover{color:var(--gold)}
+
+/* ====================== PROPIEDADES / GRID ====================== */
+.props{background:var(--paper)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{background:var(--white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.3s;cursor:pointer}
+.card:hover{transform:translateY(-6px)}
+.card .thumb{height:215px;position:relative;background-size:cover;background-position:center;background-color:var(--navy-600)}
+.card .tag{position:absolute;top:14px;left:14px;background:var(--gold);color:var(--navy-900);font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:6px 12px;border-radius:4px}
+.card .body{padding:22px}
+.card .ptype{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.card h3{font-family:var(--serif);font-weight:600;font-size:1.2rem;margin:8px 0 4px;color:var(--navy-900)}
+.card .loc{font-size:.86rem;color:var(--muted);margin-bottom:16px}
+.card .meta{display:flex;gap:18px;font-size:.8rem;color:var(--ink);border-top:1px solid #eceae3;padding-top:14px}
+.card .meta span{display:flex;align-items:center;gap:6px}
+.card .price{margin-top:14px;font-family:var(--serif);font-size:1.25rem;font-weight:700;color:var(--navy-700)}
+.center{text-align:center;margin-top:48px}
+
+/* Barra de filtros (páginas internas) */
+.filterbar{background:var(--white);box-shadow:var(--shadow);border-radius:var(--radius);
+  padding:18px;display:grid;grid-template-columns:repeat(4,1fr) auto;gap:12px;margin-bottom:46px;margin-top:-70px;position:relative;z-index:3}
+.filterbar label{display:block;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:6px;font-weight:600}
+.filterbar select,.filterbar input{width:100%;padding:11px 12px;border-radius:6px;border:1px solid #d9d6cd;background:var(--paper);font-family:var(--sans);font-size:.9rem}
+.filterbar .field-go{display:flex;align-items:flex-end}
+.filterbar .btn{width:100%;text-align:center}
+
+/* ====================== NOSOTROS ====================== */
+.about{background:var(--navy-900);color:var(--white)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about .stat-row{display:flex;gap:42px;margin-top:34px}
+.about .stat .num{font-family:var(--serif);font-size:2.6rem;color:var(--gold);font-weight:700}
+.about .stat .lbl{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.about h2.title{color:var(--white)}
+.about p{color:rgba(255,255,255,.82);margin-bottom:14px}
+.about .emblem{position:relative;aspect-ratio:1;border:1px solid rgba(201,162,75,.35);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle at 50% 40%, rgba(42,49,99,.6), rgba(15,20,48,.9))}
+.about .emblem span{font-family:var(--serif);font-size:11rem;font-weight:700;color:var(--gold)}
+.about .emblem small{position:absolute;bottom:18%;font-family:var(--sans);letter-spacing:.4em;font-size:.7rem;color:var(--white)}
+
+/* ====================== CONTACTO ====================== */
+.contact{background:var(--paper)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:54px}
+.contact form{display:grid;gap:16px}
+.contact .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact input,.contact textarea{width:100%;padding:13px 14px;border:1px solid #d9d6cd;border-radius:6px;font-family:var(--sans);font-size:.92rem;background:var(--white)}
+.contact textarea{min-height:130px;resize:vertical}
+.contact .info-block{margin-bottom:26px}
+.contact .info-block .k{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:4px}
+.contact .info-block .v{font-size:1.05rem;color:var(--navy-900);font-weight:500}
+
+/* ====================== FOOTER ====================== */
+footer{background:var(--navy-900);color:rgba(255,255,255,.75);padding:60px 0 28px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:40px}
+footer .brand .name{font-size:1.3rem}
+footer h4{color:var(--white);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+footer ul{list-style:none}
+footer ul li{margin-bottom:9px;font-size:.88rem}
+footer ul li a:hover{color:var(--gold)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.78rem;color:rgba(255,255,255,.5)}
+
+/* WhatsApp flotante */
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;background:#25D366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.3);transition:.25s}
+.wa:hover{transform:scale(1.08)}
+
+/* ====================== RESPONSIVE ====================== */
+@media(max-width:900px){
+  .nav-links{position:fixed;inset:84px 0 auto 0;background:var(--navy-900);flex-direction:column;gap:0;padding:10px 0;display:none}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:14px 24px;width:100%}
+  .nav-toggle{display:block}
+  .split{grid-template-columns:1fr;min-height:auto}
+  .panel{min-height:62vh}
+  .panel h2{font-size:2.6rem}
+  .filterbar{grid-template-columns:1fr 1fr;margin-top:0}
+  .grid{grid-template-columns:1fr 1fr}
+  .about .wrap,.contact .wrap{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .page-hero h1{font-size:2.2rem}
+}
+@media(max-width:560px){
+  .grid{grid-template-columns:1fr}
+  .filterbar{grid-template-columns:1fr}
+  .contact .row{grid-template-columns:1fr}
+  .panel-inner{padding:30px}
+  .panel h2{font-size:2.1rem}
+}

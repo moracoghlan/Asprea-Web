@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Proyectos | Asprea Propiedades</title>
+  <meta name="description" content="Emprendimientos y desarrollos inmobiliarios. Invertí desde el pozo con Asprea Propiedades, inmobiliaria desde 1954." />
+  <meta name="keywords" content="proyectos, emprendimientos, desarrollos, pozo, inversión, Asprea Propiedades" />
+  <meta name="author" content="Asprea Propiedades" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://www.aspreapropiedades.com.ar/proyectos" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Asprea Propiedades" />
+  <meta property="og:title" content="Proyectos | Asprea Propiedades" />
+  <meta property="og:description" content="Emprendimientos y desarrollos. Invertí desde el pozo." />
+  <meta property="og:url" content="https://www.aspreapropiedades.com.ar/proyectos" />
+  <meta property="og:locale" content="es_AR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0F1430" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="header" class="solid">
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <span class="name">ASPREA</span>
+        <span class="sub">PROPIEDADES · DESDE 1954</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Inicio</a>
+        <a href="casas.html">Casas</a>
+        <a href="proyectos.html" class="active">Proyectos</a>
+        <a href="index.html#nosotros">Nosotros</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO de la página -->
+  <section class="page-hero">
+    <div class="bg" style="background-image:linear-gradient(135deg,#3a4374,#141A3C)"></div>
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Inicio</a> &nbsp;/&nbsp; Proyectos</div>
+      <span class="eyebrow">Emprendimientos · Pozo · Inversión</span>
+      <h1>Proyectos</h1>
+      <p>Desarrollos y emprendimientos en construcción. Oportunidades de inversión desde el pozo con condiciones preferenciales.</p>
+    </div>
+  </section>
+
+  <!-- LISTADO DE PROYECTOS -->
+  <section class="props">
+    <div class="container">
+
+      <!-- Filtros -->
+      <form class="filterbar" onsubmit="return false;">
+        <div>
+          <label>Estado</label>
+          <select><option>Todos</option><option>En pozo</option><option>En construcción</option><option>Terminado</option></select>
+        </div>
+        <div>
+          <label>Tipo</label>
+          <select><option>Edificio</option><option>Barrio cerrado</option><option>Loteo</option><option>Mixto</option></select>
+        </div>
+        <div>
+          <label>Ubicación</label>
+          <input type="text" placeholder="Localidad o zona" />
+        </div>
+        <div>
+          <label>Entrega</label>
+          <select><option>Indistinto</option><option>2026</option><option>2027</option><option>2028+</option></select>
+        </div>
+        <div class="field-go">
+          <button class="btn btn-gold">Buscar</button>
+        </div>
+      </form>
+
+      <div class="grid">
+        <article class="card">
+          <div class="thumb" style="background-image:linear-gradient(135deg,#3a4374,#0F1430)"><span class="tag">En pozo</span></div>
+          <div class="body">
+            <span class="ptype">Edificio</span>
+            <h3>Residencias del Parque</h3>
+            <p class="loc">Zona céntrica · Entrega 2027</p>
+            <div class="meta"><span>1 a 3 amb.</span><span>Amenities</span><span>Cochera</span></div>
+            <div class="price">Desde USD 95.000</div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb" style="background-image:linear-gradient(135deg,#2A3163,#141A3C)"><span class="tag">En construcción</span></div>
+          <div class="body">
+            <span class="ptype">Barrio cerrado</span>
+            <h3>Altos de Asprea</h3>
+            <p class="loc">Zona norte · Entrega 2026</p>
+            <div class="meta"><span>Lotes 600 m²</span><span>Seguridad</span><span>Club house</span></div>
+            <div class="price">Desde USD 78.000</div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb" style="background-image:linear-gradient(135deg,#343b6b,#1C2350)"><span class="tag">En pozo</span></div>
+          <div class="body">
+            <span class="ptype">Loteo</span>
+            <h3>Tierras del Sur</h3>
+            <p class="loc">Zona de expansión · Entrega 2028</p>
+            <div class="meta"><span>Lotes 400 m²</span><span>Servicios</span><span>Financiación</span></div>
+            <div class="price">Desde USD 42.000</div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb" style="background-image:linear-gradient(135deg,#3a4374,#141A3C)"><span class="tag">Terminado</span></div>
+          <div class="body">
+            <span class="ptype">Edificio</span>
+            <h3>Torre Mirador</h3>
+            <p class="loc">Microcentro · Entrega inmediata</p>
+            <div class="meta"><span>2 y 3 amb.</span><span>Terraza</span><span>SUM</span></div>
+            <div class="price">Desde USD 140.000</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="center">
+        <a href="#" class="btn btn-gold">Ver todos los proyectos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INVERSIÓN / CTA -->
+  <section class="about">
+    <div class="container wrap">
+      <div>
+        <span class="eyebrow">Invertí con respaldo</span>
+        <h2 class="title">Tu inversión, en buenas manos.</h2>
+        <p>Seleccionamos cada emprendimiento con el mismo criterio con el que cuidamos el patrimonio de nuestros clientes desde 1954. Acompañamos todo el proceso, del pozo a la escritura.</p>
+        <div class="stat-row">
+          <div class="stat"><div class="num">+70</div><div class="lbl">Años de experiencia</div></div>
+          <div class="stat"><div class="num">100%</div><div class="lbl">Acompañamiento</div></div>
+        </div>
+      </div>
+      <div class="emblem">
+        <span>A</span>
+        <small>PROPIEDADES</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="contact" id="contacto">
+    <div class="container wrap">
+      <div>
+        <span class="eyebrow">¿Te interesa invertir?</span>
+        <h2 class="title">Pedí información</h2>
+        <div class="info-block"><div class="k">Teléfono</div><div class="v">4294 4666</div></div>
+        <div class="info-block"><div class="k">WhatsApp</div><div class="v">11 5165 6452</div></div>
+        <div class="info-block"><div class="k">Instagram</div><div class="v">@inmobiliaria.asprea</div></div>
+      </div>
+      <div>
+        <form onsubmit="return false;">
+          <div class="row">
+            <input type="text" placeholder="Nombre y apellido" />
+            <input type="tel" placeholder="Teléfono" />
+          </div>
+          <input type="email" placeholder="Email" />
+          <textarea placeholder="¿Qué proyecto te interesa?"></textarea>
+          <button class="btn btn-gold">Enviar consulta</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand">
+            <span class="name" style="color:var(--gold);font-family:var(--serif);font-weight:700;letter-spacing:.3em">ASPREA</span>
+            <span class="sub" style="color:#fff;font-size:.6rem;letter-spacing:.4em;margin-top:6px;display:block">PROPIEDADES · DESDE 1954</span>
+          </div>
+          <p style="margin-top:18px;max-width:320px;font-size:.88rem">Inmobiliaria con trayectoria desde 1954. Casas y proyectos destacados.</p>
+        </div>
+        <div>
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="casas.html">Casas</a></li>
+            <li><a href="proyectos.html">Proyectos</a></li>
+            <li><a href="index.html#nosotros">Nosotros</a></li>
+            <li><a href="index.html#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contacto</h4>
+          <ul>
+            <li>Tel: 4294 4666</li>
+            <li>WhatsApp: 11 5165 6452</li>
+            <li>@inmobiliaria.asprea</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Asprea Propiedades. Todos los derechos reservados.</span>
+        <span>Esqueleto inicial — desarrollo en proceso.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa" href="https://wa.me/541151656452" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.207zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </a>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+    document.querySelectorAll('#navLinks a').forEach(a =>
+      a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open'))
+    );
+  </script>
+</body>
+</html>
